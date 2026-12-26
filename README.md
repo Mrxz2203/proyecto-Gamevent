@@ -2,7 +2,7 @@
 
 Landing page estática construida con **Astro** y **Tailwind CSS** para GamEvent, una empresa que organiza bodas, cumpleaños, eventos corporativos y reuniones sociales. El sitio presenta la marca, sus servicios, portafolio de trabajos realizados, testimonios de clientes, preguntas frecuentes y un formulario de contacto que redirige a WhatsApp.
 
-## 🚀 Stack técnico
+##  Stack técnico
 
 - **[Astro](https://astro.build/)** — generador de sitios estáticos, componentes `.astro`
 - **Tailwind CSS** (`@import "tailwindcss"`) — utilidades de estilo
@@ -10,7 +10,7 @@ Landing page estática construida con **Astro** y **Tailwind CSS** para GamEvent
 - Tipografías: **Playfair Display** (títulos) e **Inter** (texto), vía Google Fonts
 - JavaScript nativo (sin frameworks de UI) para interactividad: menú móvil, header con scroll, acordeón de FAQ (`<details>`/`<summary>`)
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 src/
@@ -41,7 +41,7 @@ src/
         └── Card.astro         # (vacío — pendiente)
 ```
 
-## ✨ Características
+##  Características
 
 - **Header dinámico**: transparente sobre el Hero, cambia a fondo sólido con blur y sombra al superar el umbral de scroll; incluye menú hamburguesa animado en móvil.
 - **Logo SVG reutilizable** con tres variantes de color (`gold`, `light`, `dark`) para adaptarse a distintos fondos.
@@ -53,7 +53,7 @@ src/
 - **SEO y redes sociales**: metaetiquetas Open Graph y Twitter Card configuradas en `Layout.astro`.
 - Totalmente **responsive**, con imágenes optimizadas (`widths`, `sizes`, formato `webp`) mediante `astro:assets`.
 
-## 🛠️ Instalación y uso
+##  Instalación y uso
 
 ```bash
 # Instalar dependencias
@@ -69,15 +69,3 @@ npm run build
 npm run preview
 ```
 
-## ⚙️ Configuración pendiente
-
-- **WhatsApp**: reemplazar el número de placeholder (`51999999999`) en `ContactForm.astro` por el número real de GamEvent.
-- **Redes sociales**: actualizar los enlaces de Instagram, Facebook y TikTok en `Footer.astro` (actualmente apuntan a las URLs base de cada red).
-- **Componentes UI**: `Button.astro`, `Card.astro` y `SectionTitle.astro` están creados pero vacíos, pendientes de implementación.
-- **Imágenes**: el proyecto espera assets en `src/assets/images/` organizados por sección (`hero/`, `about/`, `services/`, `portfolio/`, `testimonials/`), además de `public/favicon.svg` y `public/og-image.webp`.
-
-## 📬 Contacto (datos mostrados en el sitio)
-
-- **Teléfono / WhatsApp:** +51 999 999 999 *(placeholder)*
-- **Correo:** contacto@gamevent.com
-- **Ubicación:** Lima, Perú
